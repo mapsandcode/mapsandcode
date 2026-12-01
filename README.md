@@ -1,9 +1,9 @@
-<h4>👋 Hi, I'm @mapsandcode (Fatmanur Caglar), I'm an Engineer, React Front-End Web, Backend and Native Mobile Developer.</h4>
+<h4>👋 Hi, I'm @mapsandcode (Fatmanur Caglar), I'm an Engineer, React Front-End Web, Backend and Raect Native Mobile Developer.</h4>
 
 
 - 👀 I’m interested in engineering, software development,AI,GIS and technologi.
 
-- 💻 I’m currently focused on **HTML, CSS, JS,**
+- 💻 I’m currently focused on **HTML, CSS, JS, ReactJS, React Native, Nodejs **
   
 - 💞️ I look forward to taking part in challenging projects in creative teams.
 
